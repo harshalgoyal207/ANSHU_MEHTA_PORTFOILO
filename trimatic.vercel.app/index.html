@@ -1,0 +1,2989 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Resource Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="preconnect" href="https://player.vimeo.com" />
+    <link rel="preconnect" href="https://www.youtube.com" />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+    
+    <title>ANSHU MEHTA</title>
+    <meta
+      name="description"
+      content="ANSHU MEHTA is a creative digital studio crafting immersive, interaction-driven websites and digital experiences."
+    />
+
+    <!-- Favicon — TM rendered in Blanka Regular via Chrome headless, 96×96 PNG -->
+    <link rel="icon" href="assets/favicon.png" type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="assets/favicon.png" />
+
+    <!-- Browser / OS theme colors -->
+    <meta name="theme-color" content="#fe6e00" />
+    <meta name="msapplication-TileColor" content="#050505" />
+
+    <!-- ── Open Graph (Facebook, WhatsApp, LinkedIn, Discord, Telegram …) ── -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ANSHU MEHTA" />
+    <meta property="og:title" content="ANSHU MEHTA — Be The Prime" />
+    <meta
+      property="og:description"
+      content="We don't just create content. We engineer attention. Cinematic storytelling, precision editing, scalable content systems."
+    />
+    <meta property="og:url" content="https://anshu-mehta.vercel.app/" />
+    <meta
+      property="og:image"
+      content="https://anshu-mehta.vercel.app/assets/page_preview.webp"
+    />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ANSHU MEHTA — Let's Create Something Legendary"
+    />
+
+    <!-- ── Twitter / X Card ── -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ANSHU MEHTA — Be The Prime" />
+    <meta
+      name="twitter:description"
+      content="We don't just create content. We engineer attention. Cinematic storytelling, precision editing, scalable content systems."
+    />
+    <meta
+      name="twitter:image"
+      content="https://anshu-mehta.vercel.app/assets/page_preview.webp"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="ANSHU MEHTA — Let's Create Something Legendary"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preconnect" href="https://unpkg.com" crossorigin />
+    <!-- Vimeo — preconnect so player iframes start handshake before scroll -->
+    <link rel="preconnect" href="https://player.vimeo.com" crossorigin />
+    <link rel="preconnect" href="https://i.vimeocdn.com" crossorigin />
+    <link rel="dns-prefetch" href="https://f.vimeocdn.com" />
+    <link rel="dns-prefetch" href="https://fresnel.vimeocdn.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.cdnfonts.com/css/blanka" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Vercel Web Analytics -->
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <!-- Target Cursor Brackets -->
+    <div class="cursor-brackets" id="cursorBrackets" aria-hidden="true">
+      <span class="cb cb-tl"></span>
+      <span class="cb cb-tr"></span>
+      <span class="cb cb-bl"></span>
+      <span class="cb cb-br"></span>
+    </div>
+    <div class="fx-silk" aria-hidden="true"></div>
+    <div class="fx-noise" aria-hidden="true"></div>
+    <div class="fx-splash" id="fx-splash" aria-hidden="true"></div>
+
+    <!-- Preloader / Intro Animation -->
+    <div class="preloader" id="preloader">
+      <div class="preloader-bg preloader-bg-top"></div>
+      <div class="preloader-bg preloader-bg-bottom"></div>
+      <div class="preloader-content">
+        <div class="preloader-text">
+          <h1 class="preloader-title">ANSHU MEHTA</h1>
+        </div>
+        <div class="preloader-line"></div>
+        <div class="preloader-text">
+          <h2 class="preloader-title">BE THE PRIME</h2>
+        </div>
+      </div>
+      <div class="preloader-corners">
+        <div class="corner-info top-left">
+          <span>India</span>
+          <span>Est. 2026</span>
+        </div>
+        <div class="corner-info top-right">
+          <span>System Ready</span>
+          <span>V 2.0</span>
+        </div>
+        <div class="corner-counter">
+          <span id="counter">000</span>
+        </div>
+      </div>
+      <div class="preloader-noise"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main">
+      <!-- ═══════════════════════════════════════════════════════════════
+             NAVBAR — lives outside .hero to avoid isolation/overflow bugs
+        ═══════════════════════════════════════════════════════════════ -->
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <div class="nav-inner">
+          <div class="nav-logo">
+            <span class="logo-text">ANSHU MEHTA</span>
+          </div>
+
+          <div
+            class="nav-menu"
+            id="nav-menu"
+            role="navigation"
+            aria-hidden="true"
+          >
+            <a href="#about" class="nav-link cursor-target">About</a>
+            <a href="#services" class="nav-link cursor-target">Services</a>
+            <a href="#design-gallery" class="nav-link cursor-target">Design</a>
+            <a href="#work" class="nav-link cursor-target">Work</a>
+            <a href="#pricing" class="nav-link cursor-target">Pricing</a>
+            <a href="#contact" class="nav-link cursor-target">Contact</a>
+            <!-- Mobile-only CTA inside the overlay -->
+            <a href="#contact" class="nav-pill-mobile cursor-target"
+              >Let's Talk →</a
+            >
+          </div>
+
+          <div class="nav-right">
+            <a href="#contact" class="nav-pill magnetic-btn cursor-target"
+              >Let's Talk</a
+            >
+            <button
+              class="nav-toggle"
+              id="nav-toggle"
+              type="button"
+              aria-controls="nav-menu"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="nav-toggle__bar"></span>
+              <span class="nav-toggle__bar"></span>
+              <span class="nav-toggle__bar nav-toggle__bar--short"></span>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <!-- BG layers (CSS only, zero JS) -->
+        <div class="h-bg" aria-hidden="true">
+          <div class="h-bg__mesh"></div>
+          <div class="h-bg__noise"></div>
+          <div class="h-bg__vignette"></div>
+          <div class="h-bg__line h-bg__line--1"></div>
+          <div class="h-bg__line h-bg__line--2"></div>
+          <!-- Logo as atmospheric BG element with backlight -->
+          <div class="h-logo-container" aria-hidden="true">
+            <div class="h-logo-glow"></div>
+            <img src="assets/anshumehtalogo.PNG" class="h-logo-img" alt="" />
+          </div>
+        </div>
+
+        <!-- Hero main -->
+        <div class="h-main">
+          <!-- Eyebrow tag -->
+          <div class="h-tag" id="hTag">
+            <span class="h-tag__dot"></span>
+            <span class="h-tag__text"
+              >Creative Video Studio &nbsp;/&nbsp; Est. 2026</span
+            >
+          </div>
+
+          <!-- Headline — each word wrapped for clip reveal -->
+          <h1 class="h-title" id="hTitle" aria-label="We  Engineer Attention">
+            <span class="h-title__row">
+              <span class="h-title__clip"
+                ><span class="h-title__word">We</span></span
+              >
+              <span class="h-title__clip"
+                ><span class="h-title__word">Engineer</span></span
+              >
+            </span>
+            <span class="h-title__row h-title__row--accent">
+              <span class="h-title__clip"
+                ><span class="h-title__word h-title__word--stroke"
+                  >Attention</span
+                ></span
+              >
+            </span>
+          </h1>
+
+          <!-- Bottom row: copy + stats + CTA -->
+          <div class="h-bottom" id="hBottom">
+            <div class="h-bottom__left">
+              <p class="h-desc">
+                <span class="typewriter-text" id="typewriter"></span
+                ><span class="typewriter-cursor">|</span>
+              </p>
+              <div class="h-cta">
+                <a href="#work" class="h-btn h-btn--fill magnetic-btn">
+                  <span>View Work</span>
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  >
+                    <path d="M7 7h10v10M7 17L17 7" />
+                  </svg>
+                </a>
+                <a href="#contact" class="h-btn h-btn--outline magnetic-btn"
+                  >Start a Project</a
+                >
+              </div>
+            </div>
+            <!-- Redesigned HUD stats -->
+            <div class="h-stats-hud">
+              <div class="hud-bracket hud-bracket--l"></div>
+              <div class="hud-content">
+                <div class="hud-item">
+                  <span class="hud-val">10M<small>+</small></span>
+                  <span class="hud-lbl">Reach</span>
+                </div>
+                <div class="hud-sep"></div>
+                <div class="hud-item">
+                  <span class="hud-val">500<small>+</small></span>
+                  <span class="hud-lbl">Projects</span>
+                </div>
+                <div class="hud-sep"></div>
+                <div class="hud-item">
+                  <span class="hud-val">98<small>%</small></span>
+                  <span class="hud-lbl">Retention</span>
+                </div>
+              </div>
+              <div class="hud-bracket hud-bracket--r"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marquee strip -->
+        <div class="h-marquee" aria-hidden="true">
+          <div class="h-marquee__track">
+            <span>Reels</span><em>◆</em> <span>Cinematics</span><em>◆</em>
+            <span>Branding</span><em>◆</em> <span>Motion Graphics</span
+            ><em>◆</em> <span>Short Form</span><em>◆</em> <span>Thumbnails</span
+            ><em>◆</em> <span>LUTs</span><em>◆</em> <span>Phonk Edits</span
+            ><em>◆</em> <span>Reels</span><em>◆</em> <span>Cinematics</span
+            ><em>◆</em> <span>Branding</span><em>◆</em>
+            <span>Motion Graphics</span><em>◆</em> <span>Short Form</span
+            ><em>◆</em> <span>Thumbnails</span><em>◆</em> <span>LUTs</span
+            ><em>◆</em> <span>Phonk Edits</span><em>◆</em>
+          </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="h-scroll" id="hScroll">
+          <div class="h-scroll__mouse">
+            <div class="h-scroll__wheel"></div>
+          </div>
+          <span>Scroll</span>
+        </div>
+      </section>
+
+      <!-- Featured Collaboration Section -->
+      <section class="featured-collab" id="stockburner">
+        <div class="container">
+          <div class="fc-grid">
+            <div class="fc-content">
+              <span class="section-label">01 • Featured Collaboration</span>
+              <h2 class="fc-title">
+                Strategic Partner for <br />
+                <span class="fc-title-accent">Stock Burner</span>
+              </h2>
+              <div class="fc-stats">
+                <div class="fc-stat">
+                  <span class="fc-stat-num">200M+</span>
+                  <span class="fc-stat-label">Views Generated</span>
+                </div>
+                <div class="fc-stat">
+                  <span class="fc-stat-num">3+</span>
+                  <span class="fc-stat-label">Creators Managed</span>
+                </div>
+              </div>
+              <p class="fc-description">
+                Elevating financial storytelling through cinematic precision. As the primary creative force behind Stock Burner, we've engineered attention at a massive scale, transforming complex market data into viral visual experiences.
+              </p>
+              <div class="fc-cta">
+                <a
+                  href="https://youtube.com/@stockburnerofficial?si=rONeka1bUD66MMBs"
+                  target="_blank"
+                  rel="noopener"
+                  class="h-btn h-btn--fill magnetic-btn"
+                >
+                  <span>Visit Channel</span>
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  >
+                    <path d="M7 7h10v10M7 17L17 7" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="fc-visual">
+              <div class="fc-image-wrap">
+                <div class="fc-image-overlay"></div>
+                <img
+                  src="assets/stockburner.png"
+                  alt="Stock Burner Collaboration Proof"
+                  class="fc-image"
+                  loading="lazy"
+                />
+                <div class="fc-border-lines">
+                  <span class="bl-t"></span>
+                  <span class="bl-r"></span>
+                  <span class="bl-b"></span>
+                  <span class="bl-l"></span>
+                </div>
+                <div class="fc-image-glow"></div>
+                <div class="fc-image-badge">Official Proof</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trusted By Section -->
+      <section class="trusted-by" id="trusted-by">
+        <!-- Decorative logo ghosts -->
+        <div class="tb-deco tb-deco--left" aria-hidden="true">
+          <img src="assets/anshumehtalogo.PNG" alt="" loading="lazy" />
+        </div>
+        <div class="tb-deco tb-deco--right" aria-hidden="true">
+          <img src="assets/anshumehtalogo.PNG" alt="" loading="lazy" />
+        </div>
+        <div class="container">
+          <span class="trusted-label">Trusted By Creators & Brands</span>
+        </div>
+        <div class="trusted-marquee">
+          <div class="trusted-track">
+            <div class="trusted-item">YouTube Creators</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Instagram Influencers</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">E-Commerce Brands</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Music Artists</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Tech Startups</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Gaming Channels</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Fitness Coaches</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Real Estate</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">YouTube Creators</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Instagram Influencers</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">E-Commerce Brands</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Music Artists</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Tech Startups</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Gaming Channels</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Fitness Coaches</div>
+            <div class="trusted-divider">◆</div>
+            <div class="trusted-item">Real Estate</div>
+            <div class="trusted-divider">◆</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Beyond Logic Section -->
+      <section class="beyond-logic" id="philosophy">
+        <!-- Floating Particles -->
+        <div class="beyond-particles" id="beyond-particles"></div>
+
+        <div class="beyond-marquee-wrap">
+          <div class="beyond-marquee">
+            <div class="beyond-marquee-track">
+              <span>STRATEGY • BRANDING • MOTION • </span>
+              <span>STRATEGY • BRANDING • MOTION • </span>
+              <span>STRATEGY • BRANDING • MOTION • </span>
+              <span>STRATEGY • BRANDING • MOTION • </span>
+              <span>STRATEGY • BRANDING • MOTION • </span>
+              <span>STRATEGY • BRANDING • MOTION • </span>
+              <span>STRATEGY • BRANDING • MOTION • </span>
+              <span>STRATEGY • BRANDING • MOTION • </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="beyond-content">
+          <div class="beyond-grid">
+            <div class="beyond-title-wrap">
+              <h2 class="beyond-title">
+                <span class="title-char">B</span
+                ><span class="title-char">E</span
+                ><span class="title-char">Y</span
+                ><span class="title-char">O</span
+                ><span class="title-char">N</span
+                ><span class="title-char">D</span> <br />
+                <span class="beyond-title-accent">Logic</span>
+              </h2>
+            </div>
+            <div class="beyond-info">
+              <p class="beyond-description">
+                We don't just build websites; we build worlds.
+                <span class="highlight">ANSHU MEHTA</span> combines data-driven
+                strategy with cinematic storytelling to create digital
+                experiences that feel alive.
+              </p>
+              <a href="#about" class="beyond-link magnetic-btn">
+                <div class="beyond-link-icon">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 5v14"></path>
+                    <path d="m19 12-7 7-7-7"></path>
+                  </svg>
+                </div>
+                <span>Our Philosophy</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Glowing orb decoration -->
+        <div class="beyond-orb"></div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about" id="about">
+        <div class="gradient-mesh"></div>
+        <div class="floating-orb" style="top: 10%; left: 5%"></div>
+        <div
+          class="floating-orb"
+          style="bottom: 20%; right: 10%; animation-delay: 5s"
+        ></div>
+        <div class="container">
+          <div class="about-header">
+            <span class="section-label">02 • Who We Are</span>
+          </div>
+          <div class="about-content">
+            <p class="about-text" id="about-text">
+              We don’t just create content. We engineer attention. In a world
+              overwhelmed by noise, we design clarity. Through cinematic
+              storytelling, precision editing, and scalable content systems, we
+              build brands that don’t just exist — they move culture.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+             CINEMATIC REEL SECTION — Multi-Video Carousel
+        ═══════════════════════════════════════ -->
+      <section class="reel-section" id="reel" aria-label="Showreel">
+        <!-- ── VIDEO TRACK ──────────────────────── -->
+        <div class="reel-track" id="reelTrack">
+          <!-- SLIDE 1 — Long Form -->
+          <div
+            class="reel-slide reel-slide--active"
+            data-title="Long Form"
+            data-cat="◆ Long Form"
+            data-vid="yyOWvGYLHZ8"
+            data-platform="youtube"
+          >
+            <iframe
+              class="reel-yt"
+              data-src="https://www.youtube.com/embed/yyOWvGYLHZ8?autoplay=1&mute=1&loop=1&playlist=yyOWvGYLHZ8&controls=0&showinfo=0&modestbranding=1&rel=0&enablejsapi=1&playsinline=1"
+              frameborder="0"
+              allow="autoplay; fullscreen; picture-in-picture; accelerometer; encrypted-media; gyroscope"
+              aria-hidden="true"
+            ></iframe>
+          </div>
+
+          <!-- SLIDE 2 — Vlog -->
+          <div
+            class="reel-slide"
+            data-title="Vlog Story"
+            data-cat="◆ Vlog"
+            data-vid="p9fAQMfTvgw"
+            data-platform="youtube"
+          >
+            <iframe
+              class="reel-yt"
+              data-src="https://www.youtube.com/embed/p9fAQMfTvgw?autoplay=1&mute=1&loop=1&playlist=p9fAQMfTvgw&controls=0&showinfo=0&modestbranding=1&rel=0&enablejsapi=1&playsinline=1"
+              frameborder="0"
+              allow="autoplay; fullscreen; picture-in-picture; accelerometer; encrypted-media; gyroscope"
+              aria-hidden="true"
+            ></iframe>
+          </div>
+
+          <!-- SLIDE 3 — Trading -->
+          <div
+            class="reel-slide"
+            data-title="Trading Insight"
+            data-cat="◆ Trading"
+            data-vid="rXs1lBV9IMk"
+            data-platform="youtube"
+          >
+            <iframe
+              class="reel-yt"
+              data-src="https://www.youtube.com/embed/rXs1lBV9IMk?autoplay=1&mute=1&loop=1&playlist=rXs1lBV9IMk&controls=0&showinfo=0&modestbranding=1&rel=0&enablejsapi=1&playsinline=1"
+              frameborder="0"
+              allow="autoplay; fullscreen; picture-in-picture; accelerometer; encrypted-media; gyroscope"
+              aria-hidden="true"
+            ></iframe>
+          </div>
+
+          <!-- ↑ Add more slides above this line ↑ -->
+        </div>
+        <!-- /reel-track -->
+
+        <!-- ── CINEMATIC OVERLAYS ─────────────────── -->
+        <div class="reel-overlay reel-overlay--top" aria-hidden="true"></div>
+        <div class="reel-overlay reel-overlay--bottom" aria-hidden="true"></div>
+        <div
+          class="reel-overlay reel-overlay--vignette"
+          aria-hidden="true"
+        ></div>
+        <div class="reel-scanlines" aria-hidden="true"></div>
+
+        <!-- ── SLIDE CONTENT (updated by JS) ─────── -->
+        <div class="reel-content" aria-live="polite">
+          <span class="reel-eyebrow" id="reelCat">◆ Long Form</span>
+          <h2 class="reel-title">
+            <span id="reelTitleMain">Long</span>
+            <span class="reel-title-line--outline" id="reelTitleSub">Form</span>
+          </h2>
+          <button
+            type="button"
+            id="reelCta"
+            class="reel-cta magnetic-btn cursor-target"
+          >
+            <span>Watch Full Video</span>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+            >
+              <path d="M7 7h10v10M7 17L17 7" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- ── NAVIGATION ARROWS ──────────────────── -->
+        <button
+          class="reel-nav reel-nav--prev"
+          id="reelPrev"
+          aria-label="Previous video"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <button
+          class="reel-nav reel-nav--next"
+          id="reelNext"
+          aria-label="Next video"
+        >
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+
+        <!-- ── BOTTOM BAR ──────────────────────────── -->
+        <div class="reel-bar">
+          <!-- Dot indicators (built by JS) -->
+          <div
+            class="reel-dots"
+            id="reelDots"
+            role="group"
+            aria-label="Slide indicators"
+          ></div>
+
+          <!-- Counter -->
+          <div class="reel-counter">
+            <span id="reelIdx">01</span>
+            <span class="reel-counter-sep"> / </span>
+            <span id="reelTotal">04</span>
+          </div>
+
+          <!-- Mute toggle -->
+          <button
+            class="reel-mute-btn"
+            id="reelMuteBtn"
+            aria-label="Unmute video"
+            title="Toggle sound"
+          >
+            <svg
+              class="reel-icon reel-icon--muted"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <line x1="23" y1="9" x2="17" y2="15" />
+              <line x1="17" y1="9" x2="23" y2="15" />
+            </svg>
+            <svg
+              class="reel-icon reel-icon--unmuted"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+            </svg>
+          </button>
+        </div>
+        <!-- /reel-bar -->
+
+        <!-- Corner watermark -->
+        <div class="reel-corner-label" aria-hidden="true">
+          <span>ANSHU MEHTA STUDIO</span>
+          <span>SHOWREEL</span>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+             SERVICES SECTION
+        ═══════════════════════════════════════ -->
+      <section class="services-section" id="services">
+        <div class="services-inner">
+          <!-- Header -->
+          <div class="sv-header">
+            <span class="section-label sv-label">03 • What We Craft</span>
+            <h2 class="sv-title">
+              <span class="sv-title-line"
+                ><span class="sv-title-word">Creative</span></span
+              >
+              <span class="sv-title-line sv-title-line--accent"
+                ><span class="sv-title-word">Services</span></span
+              >
+            </h2>
+            <p class="sv-subtitle">
+              Two disciplines. One vision. Infinite impact.
+            </p>
+          </div>
+
+          <!-- Tab Switch -->
+          <div class="sv-tabs" role="tablist">
+            <button
+              class="sv-tab active"
+              data-tab="video"
+              role="tab"
+              aria-selected="true"
+            >
+              <span class="sv-tab-icon">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polygon points="23 7 16 12 23 17 23 7" />
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                </svg>
+              </span>
+              Video Editing
+            </button>
+            <button
+              class="sv-tab"
+              data-tab="design"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="sv-tab-icon">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <circle cx="12" cy="12" r="6" />
+                  <circle cx="12" cy="12" r="2" />
+                </svg>
+              </span>
+              Graphic Design
+            </button>
+          </div>
+
+          <!-- VIDEO EDITING PANEL -->
+          <div class="sv-panel active" id="panel-video">
+            <div class="sv-carousel-wrap">
+              <div class="sv-grid">
+                <div class="svc-card" data-index="01">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">01</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <path
+                            d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.9L15 14"
+                          />
+                          <rect x="3" y="6" width="12" height="12" rx="2" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Short Form Video Edits</h3>
+                      <p class="svc-desc">
+                        Reels, Shorts &amp; TikTok-ready cuts engineered for
+                        viral reach. Fast-paced, high-retention storytelling.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Instagram Reels</span><span>YouTube Shorts</span
+                        ><span>TikTok</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="02">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">02</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <rect x="2" y="2" width="20" height="20" rx="2.18" />
+                          <line x1="7" y1="2" x2="7" y2="22" />
+                          <line x1="17" y1="2" x2="17" y2="22" />
+                          <line x1="2" y1="12" x2="22" y2="12" />
+                          <line x1="2" y1="7" x2="7" y2="7" />
+                          <line x1="2" y1="17" x2="7" y2="17" />
+                          <line x1="17" y1="17" x2="22" y2="17" />
+                          <line x1="17" y1="7" x2="22" y2="7" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Long Form Video Edits</h3>
+                      <p class="svc-desc">
+                        Full-length YouTube videos, documentaries and brand
+                        films with cinematic pacing and chapter-perfect flow.
+                      </p>
+                      <div class="svc-tags">
+                        <span>YouTube Videos</span><span>Documentaries</span
+                        ><span>Brand Films</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="03">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">03</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <polygon
+                            points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                          />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Trendy / Phonk Edits</h3>
+                      <p class="svc-desc">
+                        High-energy, hyper-realistic cinematic edits with
+                        aggressive cuts, phonk scoring and viral-coded
+                        aesthetics.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Phonk Edits</span><span>Flashy Cuts</span
+                        ><span>Trending</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="04">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">04</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <circle cx="12" cy="12" r="2" />
+                          <path d="M12 2v20M2 12h20" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Logo Animations</h3>
+                      <p class="svc-desc">
+                        Bring your brand mark to life with smooth, professional
+                        motion intros that make every video feel premium.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Motion Logo</span><span>Intro Screen</span
+                        ><span>Brand Reveal</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="05">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">05</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <path d="M12 20h9" />
+                          <path
+                            d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"
+                          />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Motion Design</h3>
+                      <p class="svc-desc">
+                        Dynamic text animations, lower-thirds, transitions and
+                        kinetic typography that keep viewers locked in.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Kinetic Text</span><span>Lower Thirds</span
+                        ><span>Transitions</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="06">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">06</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <circle cx="12" cy="12" r="10" />
+                          <path d="M8 3.93A9 9 0 0112 12V3a9 9 0 00-4 .93z" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Cinematic Aesthetics</h3>
+                      <p class="svc-desc">
+                        Colour grading, custom LUTs and cinematic look
+                        development that transform raw footage into a visual
+                        masterpiece.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Color Grading</span><span>LUT Packs</span
+                        ><span>Film Look</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+              </div>
+              <!-- /sv-grid -->
+              <div class="sv-carousel-ui">
+                <button
+                  class="sv-carr-btn sv-carr-prev"
+                  aria-label="Previous service"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="15 18 9 12 15 6" />
+                  </svg>
+                </button>
+                <div class="sv-dots"></div>
+                <button
+                  class="sv-carr-btn sv-carr-next"
+                  aria-label="Next service"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <!-- /sv-carousel-wrap -->
+          </div>
+          <!-- /PANEL VIDEO -->
+
+          <!-- GRAPHIC DESIGN PANEL -->
+          <div class="sv-panel" id="panel-design">
+            <div class="sv-carousel-wrap">
+              <div class="sv-grid">
+                <div class="svc-card" data-index="01">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">01</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <path
+                            d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+                          />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Logo Design</h3>
+                      <p class="svc-desc">
+                        Iconic, timeless logos that express your brand identity
+                        and leave a mark that's impossible to forget.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Visual Identity</span><span>Brand Mark</span
+                        ><span>Symbol</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="02">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">02</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <rect x="3" y="3" width="18" height="18" rx="2" />
+                          <path d="M3 9h18M9 21V9" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Brand Materials</h3>
+                      <p class="svc-desc">
+                        Complete brand kits — from business cards and
+                        letterheads to social media assets and brand guidelines.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Stationery</span><span>Brand Kit</span
+                        ><span>Social Assets</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="03">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">03</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <rect x="3" y="3" width="18" height="14" rx="2" />
+                          <path d="M8 21h8M12 17v4" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Thumbnails &amp; Cover Pages</h3>
+                      <p class="svc-desc">
+                        Click-commanding thumbnails and cover designs engineered
+                        to boost CTR and elevate your digital presence.
+                      </p>
+                      <div class="svc-tags">
+                        <span>YouTube CTR</span><span>Cover Art</span
+                        ><span>Click Bait</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="04">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">04</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4z" />
+                          <path d="M8 2v16M16 6v16" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Intro Creation</h3>
+                      <p class="svc-desc">
+                        Animated brand intros and opening sequences that
+                        instantly establish authority and brand recognition.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Animated Intro</span><span>Opener</span
+                        ><span>Brand Reveal</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="05">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">05</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <circle cx="12" cy="12" r="10" />
+                          <path d="M12 8v8M8 12h8" />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Color Grading &amp; LUTs</h3>
+                      <p class="svc-desc">
+                        Custom LUT pack creation and professional colour grading
+                        for consistent, cinematic visual identity across all
+                        content.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Custom LUTs</span><span>Film Tone</span
+                        ><span>Grade</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+
+                <div class="svc-card" data-index="06">
+                  <div class="svc-card-inner">
+                    <div class="svc-num">06</div>
+                    <div class="svc-body">
+                      <div class="svc-icon-wrap">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                        >
+                          <path
+                            d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"
+                          />
+                        </svg>
+                      </div>
+                      <h3 class="svc-name">Aesthetic Visual Edits</h3>
+                      <p class="svc-desc">
+                        Artistic and editorial visual content for social media —
+                        moody, cinematic and trend-aligned graphic styles.
+                      </p>
+                      <div class="svc-tags">
+                        <span>Mood Board</span><span>Editorial</span
+                        ><span>Social Content</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="svc-line"></div>
+                </div>
+              </div>
+              <!-- /sv-grid -->
+              <div class="sv-carousel-ui">
+                <button
+                  class="sv-carr-btn sv-carr-prev"
+                  aria-label="Previous service"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="15 18 9 12 15 6" />
+                  </svg>
+                </button>
+                <div class="sv-dots"></div>
+                <button
+                  class="sv-carr-btn sv-carr-next"
+                  aria-label="Next service"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <!-- /sv-carousel-wrap -->
+          </div>
+          <!-- /PANEL DESIGN -->
+        </div>
+        <!-- /services-inner -->
+      </section>
+
+      <!-- ═══════════════════════════════════════
+             FLOWING SERVICES — Hover-reveal rows
+        ═══════════════════════════════════════ -->
+      <section
+        class="flowing-services"
+        id="flowing-services"
+        aria-label="Services Overview"
+      >
+        <!-- Interactivity hint strip -->
+        <div class="fs-hint-bar" aria-hidden="true">
+          <span class="fs-hint-label" style="color: chocolate"
+            ><b>3.5</b> &middot; <b>Services Overview</b></span
+          >
+          <span class="fs-hint-cta">
+            <svg
+              class="fs-hint-icon"
+              width="12"
+              height="17"
+              viewBox="0 0 12 18"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                x="0.75"
+                y="0.75"
+                width="10.5"
+                height="16.5"
+                rx="5.25"
+                stroke="currentColor"
+                stroke-width="1.9"
+              />
+              <line
+                x1="6"
+                y1="4"
+                x2="6"
+                y2="7.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span class="fs-ht-d"><b>Hover each row</b></span>
+            <span class="fs-ht-m">Tap each row</span>
+          </span>
+        </div>
+
+        <div class="fs-row" tabindex="0">
+          <div class="fs-row-content">
+            <span class="fs-num">01</span>
+            <h3 class="fs-title">Short Form Video</h3>
+            <span class="fs-meta">Reels &middot; Shorts &middot; TikTok</span>
+            <span class="fs-arrow" aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6" /></svg
+            ></span>
+          </div>
+          <div class="fs-fill" aria-hidden="true">
+            <div class="fs-marquee">
+              <span
+                >SHORT FORM VIDEO ✦ REELS ✦ YOUTUBE SHORTS ✦ TIKTOK ✦ INSTAGRAM
+                ✦ VIRAL EDITS ✦ </span
+              ><span
+                >SHORT FORM VIDEO ✦ REELS ✦ YOUTUBE SHORTS ✦ TIKTOK ✦ INSTAGRAM
+                ✦ VIRAL EDITS ✦
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fs-row" tabindex="0">
+          <div class="fs-row-content">
+            <span class="fs-num">02</span>
+            <h3 class="fs-title">Cinematic Edits</h3>
+            <span class="fs-meta">Long Form &middot; Brand Films</span>
+            <span class="fs-arrow" aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6" /></svg
+            ></span>
+          </div>
+          <div class="fs-fill" aria-hidden="true">
+            <div class="fs-marquee">
+              <span
+                >CINEMATIC EDITS ✦ LONG FORM ✦ BRAND FILMS ✦ DOCUMENTARIES ✦
+                COLOR GRADE ✦ STORYTELLING ✦ </span
+              ><span
+                >CINEMATIC EDITS ✦ LONG FORM ✦ BRAND FILMS ✦ DOCUMENTARIES ✦
+                COLOR GRADE ✦ STORYTELLING ✦
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fs-row" tabindex="0">
+          <div class="fs-row-content">
+            <span class="fs-num">03</span>
+            <h3 class="fs-title">Phonk Edits</h3>
+            <span class="fs-meta">Aggressive Cuts &middot; Viral</span>
+            <span class="fs-arrow" aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6" /></svg
+            ></span>
+          </div>
+          <div class="fs-fill" aria-hidden="true">
+            <div class="fs-marquee">
+              <span
+                >PHONK EDITS ✦ AGGRESSIVE CUTS ✦ VIRAL AESTHETICS ✦ TRENDING ✦
+                HIGH ENERGY ✦ FLASHY ✦ </span
+              ><span
+                >PHONK EDITS ✦ AGGRESSIVE CUTS ✦ VIRAL AESTHETICS ✦ TRENDING ✦
+                HIGH ENERGY ✦ FLASHY ✦
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fs-row" tabindex="0">
+          <div class="fs-row-content">
+            <span class="fs-num">04</span>
+            <h3 class="fs-title">Logo Design</h3>
+            <span class="fs-meta">Brand Mark &middot; Identity</span>
+            <span class="fs-arrow" aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6" /></svg
+            ></span>
+          </div>
+          <div class="fs-fill" aria-hidden="true">
+            <div class="fs-marquee">
+              <span
+                >LOGO DESIGN ✦ BRAND MARK ✦ WORDMARK ✦ MONOGRAM ✦ ICON DESIGN ✦
+                IDENTITY ✦ </span
+              ><span
+                >LOGO DESIGN ✦ BRAND MARK ✦ WORDMARK ✦ MONOGRAM ✦ ICON DESIGN ✦
+                IDENTITY ✦
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fs-row" tabindex="0">
+          <div class="fs-row-content">
+            <span class="fs-num">05</span>
+            <h3 class="fs-title">Social Graphics</h3>
+            <span class="fs-meta">Instagram &middot; Thumbnails</span>
+            <span class="fs-arrow" aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6" /></svg
+            ></span>
+          </div>
+          <div class="fs-fill" aria-hidden="true">
+            <div class="fs-marquee">
+              <span
+                >SOCIAL GRAPHICS ✦ THUMBNAILS ✦ BANNERS ✦ COVER PAGES ✦ STORIES
+                ✦ POSTS ✦ </span
+              ><span
+                >SOCIAL GRAPHICS ✦ THUMBNAILS ✦ BANNERS ✦ COVER PAGES ✦ STORIES
+                ✦ POSTS ✦
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fs-row" tabindex="0">
+          <div class="fs-row-content">
+            <span class="fs-num">06</span>
+            <h3 class="fs-title">Brand Kits</h3>
+            <span class="fs-meta">Style Guides &middot; Materials</span>
+            <span class="fs-arrow" aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6" /></svg
+            ></span>
+          </div>
+          <div class="fs-fill" aria-hidden="true">
+            <div class="fs-marquee">
+              <span
+                >BRAND KITS ✦ STYLE GUIDES ✦ STATIONERY ✦ MATERIALS ✦ PACKAGING
+                ✦ GUIDELINES ✦ </span
+              ><span
+                >BRAND KITS ✦ STYLE GUIDES ✦ STATIONERY ✦ MATERIALS ✦ PACKAGING
+                ✦ GUIDELINES ✦
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+             3D CIRCULAR DESIGN GALLERY
+        ═══════════════════════════════════════ -->
+      <!-- ═══════════════════════════════════════
+             3D CIRCULAR DESIGN GALLERY
+        ═══════════════════════════════════════ -->
+      <section class="design-gallery" id="design-gallery">
+        <div class="dg-bg" aria-hidden="true"></div>
+
+        <div class="dg-inner">
+          <div class="dg-header">
+            <span class="section-label dg-label">05 &bull; Design Portfolio</span>
+            <h2 class="dg-title">
+              <span class="dg-tl"><span class="dg-tw">Visual</span></span>
+              <span class="dg-tl dg-tl--alt"><span class="dg-tw">Designs</span></span>
+            </h2>
+            <p class="dg-desc">
+              Logos &nbsp;&middot;&nbsp; Brand Kits &nbsp;&middot;&nbsp;
+              Thumbnails &nbsp;&middot;&nbsp; Social Media &nbsp;&middot;&nbsp;
+              Posters &nbsp;&middot;&nbsp; Ads
+            </p>
+            <p class="dg-hint">Drag to spin &nbsp;&middot;&nbsp; Click to preview</p>
+          </div>
+
+          <div class="dg-stage" id="dgStage">
+            <div class="dg-ring" id="dgRing">
+
+              <div class="dg-card" data-i="0" data-cat="Thumbnail" data-img="assets/THUMBNAIL/1.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/1.jpg" alt="Thumbnail 1" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">01</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="1" data-cat="Thumbnail" data-img="assets/THUMBNAIL/2.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/2.jpg" alt="Thumbnail 2" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">02</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="2" data-cat="Thumbnail" data-img="assets/THUMBNAIL/3.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/3.jpg" alt="Thumbnail 3" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">03</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="3" data-cat="Thumbnail" data-img="assets/THUMBNAIL/4.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/4.jpg" alt="Thumbnail 4" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">04</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="4" data-cat="Thumbnail" data-img="assets/THUMBNAIL/5.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/5.jpg" alt="Thumbnail 5" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">05</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="5" data-cat="Thumbnail" data-img="assets/THUMBNAIL/6.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/6.jpg" alt="Thumbnail 6" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">06</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="6" data-cat="Thumbnail" data-img="assets/THUMBNAIL/7.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/7.jpg" alt="Thumbnail 7" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">07</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="7" data-cat="Thumbnail" data-img="assets/THUMBNAIL/8.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/8.jpg" alt="Thumbnail 8" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">08</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="8" data-cat="Thumbnail" data-img="assets/THUMBNAIL/9.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/9.jpg" alt="Thumbnail 9" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">09</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+              <div class="dg-card" data-i="9" data-cat="Thumbnail" data-img="assets/THUMBNAIL/10.jpg">
+                <div class="dg-card-vis">
+                  <img class="dg-img" src="assets/THUMBNAIL/10.jpg" alt="Thumbnail 10" loading="lazy" decoding="async" />
+                  <span class="dg-card-caption">Thumbnail</span>
+                </div>
+                <div class="dg-card-foot"><span class="dg-card-n">10</span><span class="dg-card-c">Thumbnail</span></div>
+              </div>
+
+            </div>
+            <!-- /dg-ring -->
+          </div>
+          <!-- /dg-stage -->
+
+          <div class="dg-controls">
+            <button class="dg-nav-btn dg-prev cursor-target" id="dgPrev" aria-label="Previous">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <div class="dg-counter">
+              <span class="dg-idx" id="dgIdx">01</span><span class="dg-sep"> / </span><span class="dg-tot">10</span>
+            </div>
+            <button class="dg-nav-btn dg-next cursor-target" id="dgNext" aria-label="Next">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <!-- /dg-inner -->
+
+        <!-- ── Infinite scrolling marquee — thumbnails 11-20 ── -->
+        <div class="dg-marquee" aria-label="Thumbnail showcase strip">
+          <div class="dg-marquee-track">
+            <!-- Set 1 -->
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/11.jpg"><img src="assets/THUMBNAIL/11.jpg" alt="Thumbnail 11" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/12.jpg"><img src="assets/THUMBNAIL/12.jpg" alt="Thumbnail 12" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/13.jpg"><img src="assets/THUMBNAIL/13.jpg" alt="Thumbnail 13" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/14.jpg"><img src="assets/THUMBNAIL/14.jpg" alt="Thumbnail 14" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/15.jpg"><img src="assets/THUMBNAIL/15.jpg" alt="Thumbnail 15" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/16.jpg"><img src="assets/THUMBNAIL/16.jpg" alt="Thumbnail 16" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/17.jpg"><img src="assets/THUMBNAIL/17.jpg" alt="Thumbnail 17" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/18.jpg"><img src="assets/THUMBNAIL/18.jpg" alt="Thumbnail 18" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/19.jpg"><img src="assets/THUMBNAIL/19.jpg" alt="Thumbnail 19" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/20.jpg"><img src="assets/THUMBNAIL/20.jpg" alt="Thumbnail 20" loading="lazy" decoding="async" /></div>
+            <!-- Set 2 — duplicate for seamless loop -->
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/11.jpg"><img src="assets/THUMBNAIL/11.jpg" alt="Thumbnail 11" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/12.jpg"><img src="assets/THUMBNAIL/12.jpg" alt="Thumbnail 12" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/13.jpg"><img src="assets/THUMBNAIL/13.jpg" alt="Thumbnail 13" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/14.jpg"><img src="assets/THUMBNAIL/14.jpg" alt="Thumbnail 14" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/15.jpg"><img src="assets/THUMBNAIL/15.jpg" alt="Thumbnail 15" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/16.jpg"><img src="assets/THUMBNAIL/16.jpg" alt="Thumbnail 16" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/17.jpg"><img src="assets/THUMBNAIL/17.jpg" alt="Thumbnail 17" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/18.jpg"><img src="assets/THUMBNAIL/18.jpg" alt="Thumbnail 18" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/19.jpg"><img src="assets/THUMBNAIL/19.jpg" alt="Thumbnail 19" loading="lazy" decoding="async" /></div>
+            <div class="dg-mq-item" data-img="assets/THUMBNAIL/20.jpg"><img src="assets/THUMBNAIL/20.jpg" alt="Thumbnail 20" loading="lazy" decoding="async" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="globe-section" id="expertise">
+        <div class="globe-noise" aria-hidden="true"></div>
+        <div class="globe-inner">
+          <!-- Left: content -->
+          <div class="globe-content">
+            <span class="section-label">04 • Our Expertise</span>
+            <h2 class="globe-title">
+              <span class="gt-line"><span class="gt-word">Design</span></span>
+              <span class="gt-line gt-line--alt"
+                ><span class="gt-word">Universe</span></span
+              >
+            </h2>
+            <p class="globe-desc">
+              Every pixel has a purpose. We craft visual identities that speak
+              before words do — from logos that define legacy to graphics that
+              stop the scroll.
+            </p>
+            <div class="globe-stats">
+              <div class="gstat">
+                <span class="gstat-num" data-target="200">0</span
+                ><span class="gstat-unit">+</span>
+                <span class="gstat-lbl">Logos Created</span>
+              </div>
+              <div class="gstat-div"></div>
+              <div class="gstat">
+                <span class="gstat-num" data-target="1000">0</span
+                ><span class="gstat-unit">+</span>
+                <span class="gstat-lbl">Graphics Made</span>
+              </div>
+              <div class="gstat-div"></div>
+              <div class="gstat">
+                <span class="gstat-num" data-target="50">0</span
+                ><span class="gstat-unit">+</span>
+                <span class="gstat-lbl">Brands Served</span>
+              </div>
+            </div>
+            <a href="#contact" class="globe-cta magnetic-btn">
+              <span>Start a Design Project</span>
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M7 7h10v10M7 17L17 7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right: Canvas Globe -->
+          <div class="globe-canvas-wrap" id="globe-wrap">
+            <canvas
+              id="globe-canvas"
+              aria-label="Interactive 3D sphere showing graphic design services"
+            ></canvas>
+            <div class="globe-glow-core" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+             VIDEO WORK SHOWCASE
+        ═══════════════════════════════════════ -->
+      <section class="work-showcase" id="work">
+        <div class="ws-noise" aria-hidden="true"></div>
+        <div class="ws-inner">
+          <div class="ws-header">
+            <div class="ws-header-left">
+              <span class="section-label">06 • Our Work</span>
+              <h2 class="ws-title">
+                <span class="wt-line"
+                  ><span class="wt-word">Featured</span></span
+                >
+                <span class="wt-line wt-line--stroke"
+                  ><span class="wt-word">Projects</span></span
+                >
+              </h2>
+            </div>
+            <div class="ws-header-right">
+              <p class="ws-desc">
+                Explore our portfolio across all categories — from cinematic
+                films to viral short-form content and brand identities.
+              </p>
+              <a
+                class="ws-viewall magnetic-btn"
+              >
+                <span>View All Work</span>
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                >
+                  <path d="M7 7h10v10M7 17L17 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+
+          <!-- Work Grid — 7 real Vimeo projects
+                     ambient loop (bg=1 mode, click opens lightbox): cards 1, 3, 6
+                     click-to-play (lightbox pop-up): cards 2, 4, 5, 7
+                     thumbnails: fetched from Vimeo oEmbed API on scroll, gradient fallback until loaded -->
+          <div class="ws-grid" id="wsGrid">
+            <!-- CARD 1 — Short Form -->
+            <div
+              class="ws-card"
+              data-category="shortform"
+            >
+              <div class="wsc-visual">
+                <video
+                  class="wsc-local-video"
+                  src="assets/VIDEO/REEL1.mp4"
+                  poster="assets/THUMBNAIL/1.jpg"
+                  muted
+                  loop
+                  playsinline
+                  autoplay
+                ></video>
+                <div class="wsc-filmgrain"></div>
+                <div class="wsc-overlay"></div>
+                <div class="wsc-center-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
+              <div class="wsc-info">
+                <span class="wsc-cat">Short Form</span>
+                <h3 class="wsc-name">REEL 01</h3>
+                <p class="wsc-meta">Fast-cut · Trending Audio · Motion Text</p>
+              </div>
+            </div>
+
+            <!-- CARD 2 — Cinematic hero -->
+            <div
+              class="ws-card ws-card--tall"
+              data-category="cinematic"
+            >
+              <div class="wsc-visual">
+                <video
+                  class="wsc-local-video"
+                  src="assets/VIDEO/REEL 2.mp4"
+                  poster="assets/THUMBNAIL/2.jpg"
+                  muted
+                  loop
+                  playsinline
+                  autoplay
+                ></video>
+                <div class="wsc-filmgrain"></div>
+                <div class="wsc-overlay"></div>
+                <div class="wsc-center-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
+              <div class="wsc-info">
+                <span class="wsc-cat">Cinematic</span>
+                <h3 class="wsc-name">REEL 02</h3>
+                <p class="wsc-meta">LUT Grade · Film Tone · Storytelling</p>
+              </div>
+            </div>
+
+            <!-- CARD 3 — Short Form -->
+            <div
+              class="ws-card"
+              data-category="shortform"
+            >
+              <div class="wsc-visual">
+                <video
+                  class="wsc-local-video"
+                  src="assets/VIDEO/REEL 3.mp4"
+                  poster="assets/THUMBNAIL/3.jpg"
+                  muted
+                  loop
+                  playsinline
+                  autoplay
+                ></video>
+                <div class="wsc-filmgrain"></div>
+                <div class="wsc-overlay"></div>
+                <div class="wsc-center-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
+              <div class="wsc-info">
+                <span class="wsc-cat">Short Form</span>
+                <h3 class="wsc-name">REEL 03</h3>
+                <p class="wsc-meta">
+                  YouTube Shorts · Hook-Driven · High Energy
+                </p>
+              </div>
+            </div>
+
+            <!-- CARD 4 — Phonk Edit -->
+            <div class="ws-card" data-category="phonk">
+              <div class="wsc-visual">
+                <video
+                  class="wsc-local-video"
+                  src="assets/VIDEO/REEL 4.mp4"
+                  poster="assets/THUMBNAIL/4.jpg"
+                  muted
+                  loop
+                  playsinline
+                  autoplay
+                ></video>
+                <div class="wsc-filmgrain"></div>
+                <div class="wsc-overlay"></div>
+                <div class="wsc-center-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
+              <div class="wsc-info">
+                <span class="wsc-cat">Phonk Edit</span>
+                <h3 class="wsc-name">REEL 04</h3>
+                <p class="wsc-meta">Aggressive Cuts · Phonk Score · Viral</p>
+              </div>
+            </div>
+
+            <!-- CARD 5 — Cinematic -->
+            <div class="ws-card" data-category="cinematic">
+              <div class="wsc-visual">
+                <video
+                  class="wsc-local-video"
+                  src="assets/VIDEO/REEL 5.mp4"
+                  poster="assets/THUMBNAIL/5.jpg"
+                  muted
+                  loop
+                  playsinline
+                  autoplay
+                  preload="metadata"
+                ></video>
+                <div class="wsc-filmgrain"></div>
+                <div class="wsc-overlay"></div>
+                <div class="wsc-center-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
+              <div class="wsc-info">
+                <span class="wsc-cat">Cinematic</span>
+                <h3 class="wsc-name">REEL 05</h3>
+                <p class="wsc-meta">Commercial · Narrative · Colour Story</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- /ws-grid -->
+        </div>
+        <!-- /ws-inner -->
+      </section>
+
+      <!-- ═══════════════════════════════════════
+             PRICING PLANS
+        ═══════════════════════════════════════ -->
+      <section class="pricing-section" id="pricing">
+        <div class="ps-bg-grid" aria-hidden="true"></div>
+        <div class="ps-inner">
+          <div class="ps-header">
+            <span class="section-label">06 • Investment</span>
+            <h2 class="ps-title">
+              <span class="pt-line"><span class="pt-word">Simple</span></span>
+              <span class="pt-line pt-line--accent"
+                ><span class="pt-word">Pricing</span></span
+              >
+            </h2>
+            <p class="ps-subtitle">
+              No hidden fees. No surprises. Just cinematic value.
+            </p>
+          </div>
+
+          <div class="ps-grid">
+            <!-- BASIC -->
+            <div class="pricing-card pc-basic" data-tier="basic">
+              <div class="pc-top">
+                <div class="pc-tier-badge">Starter</div>
+                <h3 class="pc-tier">BASIC</h3>
+                <p class="pc-tagline">
+                  Perfect for growing creators getting their content game up.
+                </p>
+              </div>
+              <div class="pc-divider"></div>
+              <ul class="pc-features">
+                <li>
+                  <span class="pf-check">✓</span> Short Form Video Edit (up to
+                  90s)
+                </li>
+                <li><span class="pf-check">✓</span> Basic Colour Correction</li>
+                <li><span class="pf-check">✓</span> Background Music Sync</li>
+                <li>
+                  <span class="pf-check">✓</span> Text &amp; Caption Overlay
+                </li>
+                <li><span class="pf-check">✓</span> 2 Revision Rounds</li>
+                <li><span class="pf-check">✓</span> Delivery in 3–5 Days</li>
+                <li class="pf-muted">
+                  <span class="pf-cross">✗</span> Motion Graphics
+                </li>
+                <li class="pf-muted">
+                  <span class="pf-cross">✗</span> Custom LUT Grading
+                </li>
+              </ul>
+              <a href="#contact" class="pc-cta magnetic-btn">Get Started</a>
+            </div>
+
+            <!-- STANDARD (featured) -->
+            <div class="pricing-card pc-standard featured" data-tier="standard">
+              <div class="pc-popular-badge">
+                <span>◆ Most Popular</span>
+              </div>
+              <div class="pc-top">
+                <div class="pc-tier-badge">Professional</div>
+                <h3 class="pc-tier">STANDARD</h3>
+                <p class="pc-tagline">
+                  For serious creators and brands ready to scale their content.
+                </p>
+              </div>
+              <div class="pc-divider"></div>
+              <ul class="pc-features">
+                <li>
+                  <span class="pf-check">✓</span> Short &amp; Long Form Edits
+                </li>
+                <li><span class="pf-check">✓</span> Advanced Colour Grading</li>
+                <li><span class="pf-check">✓</span> Custom Motion Graphics</li>
+                <li><span class="pf-check">✓</span> Sound Design &amp; SFX</li>
+                <li><span class="pf-check">✓</span> Logo Animation</li>
+                <li><span class="pf-check">✓</span> 3 Revision Rounds</li>
+                <li>
+                  <span class="pf-check">✓</span> Rush Delivery (2–3 Days)
+                </li>
+                <li>
+                  <span class="pf-check">✓</span> Thumbnail Design Included
+                </li>
+              </ul>
+              <a href="#contact" class="pc-cta pc-cta--featured magnetic-btn"
+                >Get Started</a
+              >
+              <div class="pc-glow-border" aria-hidden="true"></div>
+            </div>
+
+            <!-- ADVANCE -->
+            <div class="pricing-card pc-advance" data-tier="advance">
+              <div class="pc-top">
+                <div class="pc-tier-badge">Cinematic</div>
+                <h3 class="pc-tier">ADVANCE</h3>
+                <p class="pc-tagline">
+                  The full cinematic arsenal for premium brands and creators.
+                </p>
+              </div>
+              <div class="pc-divider"></div>
+              <ul class="pc-features">
+                <li>
+                  <span class="pf-check">✓</span> All Formats &amp; Lengths
+                </li>
+                <li>
+                  <span class="pf-check">✓</span> Hyper-Realistic Cinematic
+                  Grade
+                </li>
+                <li>
+                  <span class="pf-check">✓</span> Custom LUT Pack Creation
+                </li>
+                <li>
+                  <span class="pf-check">✓</span> Full Motion Design Package
+                </li>
+                <li>
+                  <span class="pf-check">✓</span> Phonk / Cinematic Scoring
+                </li>
+                <li><span class="pf-check">✓</span> Unlimited Revisions</li>
+                <li>
+                  <span class="pf-check">✓</span> Priority Delivery (1–2 Days)
+                </li>
+                <li>
+                  <span class="pf-check">✓</span> Full Brand Identity Pack
+                </li>
+              </ul>
+              <a href="#contact" class="pc-cta magnetic-btn">Get Started</a>
+            </div>
+          </div>
+          <!-- /ps-grid -->
+
+          <div class="ps-note">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg>
+            Prices vary by project complexity.
+            <a href="#contact">Contact us</a> for a custom quote tailored to
+            your needs.
+          </div>
+        </div>
+        <!-- /ps-inner -->
+      </section>
+
+      <!-- ═══════════════════════════════════════
+             CONTACT + FOOTER
+        ═══════════════════════════════════════ -->
+      <section class="contact-section" id="contact">
+        <div class="cs-bg" aria-hidden="true"></div>
+
+        <div class="cs-inner">
+          <!-- Editorial header -->
+          <div class="cs-header">
+            <div class="cs-eyebrow">
+              <span class="cs-dot"></span>
+              <span
+                >Available for projects &mdash; Est. 2026 &middot; India</span
+              >
+            </div>
+            <h2 class="cs-title" id="csTitle">
+              <span class="cs-title-line"
+                ><span class="cs-title-word">Let&apos;s Create</span></span
+              >
+              <span class="cs-title-line cs-title-line--outline"
+                ><span class="cs-title-word">Something</span></span
+              >
+              <span class="cs-title-line"
+                ><span class="cs-title-word">Legendary</span></span
+              >
+            </h2>
+            <div class="cs-header-rule" aria-hidden="true">
+              <div class="cs-rule-line"></div>
+              <div class="cs-rule-pip"></div>
+              <div class="cs-rule-line"></div>
+            </div>
+          </div>
+
+          <!-- Two-column body — Editorial Open v3 -->
+          <div class="cs-body">
+            <!-- LEFT — Editorial, open, no boxes -->
+            <div class="cs-left">
+              <div class="cs-avail-badge">
+                <span class="cs-avail-dot"></span>
+                <span>Available &mdash; 2026</span>
+              </div>
+
+              <div class="cs-left-hl">
+                <span class="cslh-top">Ready To</span>
+                <span class="cslh-accent">Create.</span>
+              </div>
+
+              <p class="cs-statement">
+                We turn raw ideas into scroll-stopping visuals.<br />Drop a
+                message &mdash; we reply within 24 hours.
+              </p>
+
+              <div class="cs-stats-row">
+                <div class="cs-stat">
+                  <span class="cs-stat__num"
+                    >24<span class="cs-stat__unit">h</span></span
+                  >
+                  <span class="cs-stat__label">Response</span>
+                </div>
+                <span class="cs-stat-sep" aria-hidden="true"></span>
+                <div class="cs-stat">
+                  <span class="cs-stat__num"
+                    >100<span class="cs-stat__unit">%</span></span
+                  >
+                  <span class="cs-stat__label">Satisfaction</span>
+                </div>
+                <span class="cs-stat-sep" aria-hidden="true"></span>
+                <div class="cs-stat">
+                  <span class="cs-stat__num"
+                    >50<span class="cs-stat__unit">+</span></span
+                  >
+                  <span class="cs-stat__label">Projects</span>
+                </div>
+              </div>
+
+              <div class="cs-left-rule" aria-hidden="true"></div>
+
+              <p class="cs-reach-label">Get in touch</p>
+
+              <div class="cs-socials">
+                <a
+                  href="https://www.instagram.com/bty_anshu?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                  target="_blank"
+                  rel="noopener"
+                  class="cs-social-btn"
+                  aria-label="Instagram @bty_anshu"
+                  data-tooltip="@bty_anshu"
+                >
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  >
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+                  </svg>
+                </a>
+                <a
+                  href="mailto:anshumehta6375@gmail.com"
+                  class="cs-social-btn"
+                  aria-label="Email anshumehta6375@gmail.com"
+                  data-tooltip="anshumehta6375@gmail.com"
+                >
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </a>
+                <a
+                  href="https://wa.me/919153647757"
+                  target="_blank"
+                  rel="noopener"
+                  class="cs-social-btn"
+                  aria-label="WhatsApp +91 91536 47757"
+                  data-tooltip="+91 91536 47757"
+                >
+                  <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <!-- /cs-left -->
+
+            <!-- RIGHT — Clean form, no wrapper box -->
+            <div class="cs-right">
+              <div class="cs-form-top">
+                <span class="cs-form-eyebrow">Start a Project</span>
+                <p class="cs-form-sub">
+                  Tell us what you need &mdash; we&apos;ll get back within 24
+                  hours.
+                </p>
+              </div>
+
+              <form
+                class="cs-form"
+                id="csForm"
+                novalidate
+                action="https://api.web3forms.com/submit"
+                method="POST"
+              >
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="1403a4fe-f907-47fb-a345-ed062c09bd3a"
+                />
+                <input
+                  type="hidden"
+                  name="subject"
+                  value="New website enquiry - ANSHU MEHTA"
+                />
+                <input
+                  type="hidden"
+                  name="from_name"
+                  value="ANSHU MEHTA Website"
+                />
+                <input
+                  type="checkbox"
+                  name="botcheck"
+                  tabindex="-1"
+                  autocomplete="off"
+                  style="display: none"
+                  aria-hidden="true"
+                />
+
+                <div class="cs-form__row">
+                  <div class="cs-field">
+                    <label class="cs-field__label" for="cf-name"
+                      >Your Name *</label
+                    >
+                    <input
+                      class="cs-field__input"
+                      id="cf-name"
+                      type="text"
+                      name="name"
+                      placeholder="What should we call you?"
+                      autocomplete="name"
+                      required
+                    />
+                    <span class="cs-field__bar" aria-hidden="true"></span>
+                  </div>
+                  <div class="cs-field">
+                    <label class="cs-field__label" for="cf-email"
+                      >Email *</label
+                    >
+                    <input
+                      class="cs-field__input"
+                      id="cf-email"
+                      type="email"
+                      name="email"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                      required
+                    />
+                    <span class="cs-field__bar" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div class="cs-field cs-field--service">
+                  <label class="cs-field__label">Service</label>
+                  <input
+                    type="hidden"
+                    name="service"
+                    id="cf-service"
+                    value=""
+                  />
+                  <div
+                    class="cs-service-pills"
+                    id="cf-service-pills"
+                    role="group"
+                    aria-label="Select a service"
+                  >
+                    <button
+                      type="button"
+                      class="cs-pill"
+                      data-value="short-form"
+                    >
+                      Short Form
+                    </button>
+                    <button
+                      type="button"
+                      class="cs-pill"
+                      data-value="cinematic"
+                    >
+                      Cinematic
+                    </button>
+                    <button type="button" class="cs-pill" data-value="phonk">
+                      Creative Edit
+                    </button>
+                    <button type="button" class="cs-pill" data-value="logo">
+                      Logo Design
+                    </button>
+                    <button type="button" class="cs-pill" data-value="social">
+                      Social Graphics
+                    </button>
+                    <button
+                      type="button"
+                      class="cs-pill"
+                      data-value="brand-kit"
+                    >
+                      Long Form
+                    </button>
+                    <button type="button" class="cs-pill" data-value="other">
+                      Other
+                    </button>
+                  </div>
+                </div>
+
+                <div class="cs-field">
+                  <label class="cs-field__label" for="cf-msg">Message *</label>
+                  <textarea
+                    class="cs-field__input cs-field__textarea"
+                    id="cf-msg"
+                    name="message"
+                    placeholder="Tell us about your project, timeline, budget&hellip;"
+                    rows="5"
+                    required
+                  ></textarea>
+                  <span class="cs-field__bar" aria-hidden="true"></span>
+                </div>
+
+                <div class="cs-form__footer">
+                  <button class="cs-form__submit magnetic-btn" type="submit">
+                    <span class="cs-submit-text">Send Message</span>
+                    <span class="cs-submit-icon">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                      >
+                        <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" />
+                      </svg>
+                    </span>
+                  </button>
+                  <p class="cs-form__note" id="csFormNote" aria-live="polite">
+                    No spam &mdash; just results.
+                  </p>
+                </div>
+
+                <!-- success — hidden by CSS default, shown by JS -->
+                <div class="cs-form__success" id="csFormSuccess" hidden>
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                  >
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <div>
+                    <strong>Message received!</strong>
+                    <span>We&apos;ll be in touch soon.</span>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <!-- /cs-right -->
+          </div>
+          <!-- /cs-body -->
+
+          <!-- Footer Brand Text -->
+          <div class="footer-brand-text" aria-hidden="true">ANSHU MEHTA</div>
+
+          <!-- Footer Bar -->
+          <div class="cs-footer-bar">
+            <div class="cs-footer-left">
+              <span class="cs-logo-text">ANSHU MEHTA</span>
+              <span class="cs-footer-tagline">Be The Prime</span>
+            </div>
+            <div class="cs-footer-center">
+              <span>© 2026 ANSHU MEHTA · India</span>
+            </div>
+            <div class="cs-footer-right">
+            </div>
+          </div>
+        </div>
+        <!-- /cs-inner -->
+      </section>
+    </main>
+    <!-- Floating CTA -->
+    <a
+      href="#contact"
+      id="floating-cta"
+      class="floating-cta magnetic-btn"
+      aria-label="Start a Project"
+      >Let's Talk</a
+    >
+
+    <!-- Scripts -->
+    <div
+      id="a11y-live"
+      class="sr-only"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    ></script>
+    <script
+      defer
+      src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"
+    ></script>
+    <script defer src="https://player.vimeo.com/api/player.js"></script>
+    <script defer src="js/main.js"></script>
+
+    <!-- ── Reel Section Player (Vimeo + YouTube) ── -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        "use strict";
+
+        var track = document.getElementById("reelTrack");
+        var dotsWrap = document.getElementById("reelDots");
+        var prevBtn = document.getElementById("reelPrev");
+        var nextBtn = document.getElementById("reelNext");
+        var muteBtn = document.getElementById("reelMuteBtn");
+        var ctaBtn = document.getElementById("reelCta");
+        var idxEl = document.getElementById("reelIdx");
+        var totEl = document.getElementById("reelTotal");
+        var catEl = document.getElementById("reelCat");
+        var titleMain = document.getElementById("reelTitleMain");
+        var titleSub = document.getElementById("reelTitleSub");
+        var section = document.getElementById("reel");
+
+        if (!track) return;
+
+        var slides = Array.from(track.querySelectorAll(".reel-slide"));
+        var iframes = slides.map(function (s) {
+          return s.querySelector(".reel-vimeo") || s.querySelector(".reel-yt");
+        });
+        var platforms = slides.map(function (s) {
+          return s.dataset.platform || "vimeo";
+        });
+        var players = new Array(slides.length).fill(null); // Vimeo.Player instances (null for YT)
+        var current = 0;
+        var isMuted = true;
+        var sectionInView = false;
+
+        /* Check SDK availability dynamically (defer may load after DOMContentLoaded) */
+        function hasVimeoSDK() {
+          return (
+            typeof Vimeo !== "undefined" && typeof Vimeo.Player === "function"
+          );
+        }
+
+        /* ── YouTube postMessage helpers ─────────────────────── */
+        function ytCommand(iframe, func, args) {
+          if (!iframe || !iframe.contentWindow) return;
+          try {
+            iframe.contentWindow.postMessage(
+              JSON.stringify({
+                event: "command",
+                func: func,
+                args: args || [],
+              }),
+              "*"
+            );
+          } catch (_) {}
+        }
+
+        /* ── Lazy-load iframe + create SDK player ────────────── */
+        function ensurePlayer(i) {
+          var iframe = iframes[i];
+          if (!iframe) return null;
+
+          // Copy data-src → src on first use (lazy-load)
+          if (!iframe.getAttribute("src") && iframe.dataset.src) {
+            iframe.src = iframe.dataset.src;
+          }
+
+          // Create Vimeo.Player SDK wrapper (only for Vimeo slides)
+          if (
+            platforms[i] === "vimeo" &&
+            hasVimeoSDK() &&
+            !players[i] &&
+            iframe.getAttribute("src")
+          ) {
+            players[i] = new Vimeo.Player(iframe);
+
+            // Apply start-time offset if the slide specifies one
+            var startTime = slides[i].dataset.vimeoStart;
+            if (startTime) {
+              players[i].ready().then(function () {
+                players[i]
+                  .setCurrentTime(parseFloat(startTime))
+                  .catch(function () {});
+              });
+            }
+          }
+
+          return players[i];
+        }
+
+        /* ── Platform-aware play / pause ─────────────────────── */
+        function playSlide(i) {
+          if (platforms[i] === "vimeo" && players[i]) {
+            players[i].setVolume(isMuted ? 0 : 1).catch(function () {});
+            players[i].play().catch(function () {});
+          } else if (
+            platforms[i] === "youtube" &&
+            iframes[i] &&
+            iframes[i].getAttribute("src")
+          ) {
+            ytCommand(iframes[i], "playVideo");
+            ytCommand(iframes[i], isMuted ? "mute" : "unMute");
+          }
+        }
+
+        function pauseSlide(i) {
+          if (platforms[i] === "vimeo" && players[i]) {
+            players[i].setVolume(0).catch(function () {}); // mute first to prevent bleed
+            players[i].pause().catch(function () {});
+          } else if (
+            platforms[i] === "youtube" &&
+            iframes[i] &&
+            iframes[i].getAttribute("src")
+          ) {
+            ytCommand(iframes[i], "mute");
+            ytCommand(iframes[i], "pauseVideo");
+          }
+        }
+
+        /* ── Build dot buttons ───────────────────────────────── */
+        slides.forEach(function (_, i) {
+          var dot = document.createElement("button");
+          dot.className = "reel-dot" + (i === 0 ? " reel-dot--active" : "");
+          dot.setAttribute("aria-label", "Go to slide " + (i + 1));
+          dot.addEventListener("click", function () {
+            goTo(i);
+          });
+          dotsWrap.appendChild(dot);
+        });
+
+        var dots = Array.from(dotsWrap.querySelectorAll(".reel-dot"));
+        if (totEl) totEl.textContent = String(slides.length).padStart(2, "0");
+
+        /* ── goTo — pause previous, play next ────────────────── */
+        function goTo(n) {
+          pauseSlide(current);
+
+          slides[current].classList.remove("reel-slide--active");
+          dots[current].classList.remove("reel-dot--active");
+
+          current = (n + slides.length) % slides.length;
+
+          slides[current].classList.add("reel-slide--active");
+          dots[current].classList.add("reel-dot--active");
+
+          // Update UI text
+          var data = slides[current].dataset;
+          if (catEl) catEl.textContent = data.cat || "";
+          if (titleMain && titleSub) {
+            var parts = (data.title || "").split(" ");
+            titleMain.textContent = parts.slice(0, -1).join(" ") || parts[0];
+            titleSub.textContent =
+              parts.length > 1 ? parts[parts.length - 1] : "";
+          }
+          if (idxEl) idxEl.textContent = String(current + 1).padStart(2, "0");
+
+          // Load + play current slide
+          ensurePlayer(current);
+          playSlide(current);
+
+          // Preload the next slide so it's ready instantly
+          var next = (current + 1) % slides.length;
+          ensurePlayer(next);
+        }
+
+        /* ── Navigation arrows ───────────────────────────────── */
+        if (prevBtn)
+          prevBtn.addEventListener("click", function () {
+            goTo(current - 1);
+          });
+        if (nextBtn)
+          nextBtn.addEventListener("click", function () {
+            goTo(current + 1);
+          });
+
+        /* ── CTA — opens current video in lightbox ───────────── */
+        if (ctaBtn) {
+          ctaBtn.addEventListener("click", function () {
+            var slide = slides[current];
+            var vid = slide.dataset.vid;
+            var plat = slide.dataset.platform || "vimeo";
+            if (vid && window.openVideoLightbox) {
+              // Pause background reel while lightbox is open
+              pauseSlide(current);
+              window.openVideoLightbox(vid, plat);
+            }
+          });
+        }
+
+        /* ── Keyboard — scoped to reel visibility ────────────── */
+        if (section) {
+          var kbObserver = new IntersectionObserver(
+            function (entries) {
+              sectionInView = entries[0].isIntersecting;
+            },
+            { threshold: 0.15 }
+          );
+          kbObserver.observe(section);
+        }
+        document.addEventListener("keydown", function (e) {
+          if (!sectionInView) return;
+          var tag = (e.target.tagName || "").toLowerCase();
+          if (tag === "input" || tag === "textarea" || tag === "select") return;
+          if (e.key === "ArrowLeft") goTo(current - 1);
+          if (e.key === "ArrowRight") goTo(current + 1);
+        });
+
+        /* ── Mute toggle ─────────────────────────────────────── */
+        if (muteBtn)
+          muteBtn.addEventListener("click", function () {
+            isMuted = !isMuted;
+            var vol = isMuted ? 0 : 1;
+            // Only adjust volume on the CURRENT slide (not all players)
+            if (platforms[current] === "vimeo" && players[current]) {
+              players[current].setVolume(vol).catch(function () {});
+            } else if (
+              platforms[current] === "youtube" &&
+              iframes[current] &&
+              iframes[current].getAttribute("src")
+            ) {
+              ytCommand(iframes[current], isMuted ? "mute" : "unMute");
+            }
+            muteBtn.classList.toggle("reel-mute-btn--on", !isMuted);
+            muteBtn.setAttribute(
+              "aria-label",
+              isMuted ? "Unmute video" : "Mute video"
+            );
+          });
+
+        /* ── Early preload: start loading current + next slide before section is visible ── */
+        var preloaded = false;
+        if (section) {
+          var preloadObserver = new IntersectionObserver(
+            function (entries) {
+              if (entries[0].isIntersecting && !preloaded) {
+                preloaded = true;
+                ensurePlayer(0);
+                ensurePlayer(1);
+                preloadObserver.disconnect();
+              }
+            },
+            { rootMargin: "600px 0px" }
+          ); // start loading 600px before section enters
+          preloadObserver.observe(section);
+        }
+
+        /* ── Auto-play / pause on scroll visibility ──────────── */
+        if (section) {
+          var visObserver = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  ensurePlayer(current);
+                  playSlide(current);
+                } else {
+                  for (var i = 0; i < slides.length; i++) pauseSlide(i);
+                }
+              });
+            },
+            { threshold: 0.3 }
+          );
+          visObserver.observe(section);
+        }
+
+        /* ── Swipe support (mobile) ──────────────────────────── */
+        var touchStartX = 0;
+        if (section) {
+          section.addEventListener(
+            "touchstart",
+            function (e) {
+              touchStartX = e.changedTouches[0].clientX;
+            },
+            { passive: true }
+          );
+          section.addEventListener(
+            "touchend",
+            function (e) {
+              var dx = e.changedTouches[0].clientX - touchStartX;
+              if (Math.abs(dx) > 50) goTo(dx < 0 ? current + 1 : current - 1);
+            },
+            { passive: true }
+          );
+        }
+
+        /* ── Resume reel when lightbox closes ─────────────────── */
+        window.addEventListener("vlb:close", function () {
+          if (sectionInView) {
+            ensurePlayer(current);
+            playSlide(current);
+          }
+        });
+
+        /* ── Boot — set initial UI text (iframes preload via observer above) ── */
+        var data0 = slides[0].dataset;
+        if (catEl) catEl.textContent = data0.cat || "";
+        if (titleMain && titleSub) {
+          var p0 = (data0.title || "").split(" ");
+          titleMain.textContent = p0.slice(0, -1).join(" ") || p0[0];
+          titleSub.textContent = p0.length > 1 ? p0[p0.length - 1] : "";
+        }
+      });
+    </script>
+
+    <!-- ── Service Pill Selector ── -->
+    <script>
+      (function () {
+        "use strict";
+        var pillsEl = document.getElementById("cf-service-pills");
+        var hiddenEl = document.getElementById("cf-service");
+        if (!pillsEl || !hiddenEl) return;
+
+        pillsEl.querySelectorAll(".cs-pill").forEach(function (pill) {
+          pill.addEventListener("click", function () {
+            pillsEl.querySelectorAll(".cs-pill").forEach(function (p) {
+              p.classList.remove("is-active");
+              p.setAttribute("aria-pressed", "false");
+            });
+            pill.classList.add("is-active");
+            pill.setAttribute("aria-pressed", "true");
+            hiddenEl.value = pill.dataset.value || "";
+          });
+        });
+      })();
+    </script>
+
+    <!-- ── Contact Section — GSAP Reveal ── -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        "use strict";
+        if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined")
+          return;
+
+        var tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: ".cs-body",
+            start: "top 78%",
+            once: true,
+          },
+        });
+
+        /* Left column — staggered reveal */
+        tl.from(
+          ".cs-avail-badge",
+          { opacity: 0, y: 16, duration: 0.5, ease: "power3.out" },
+          0
+        )
+          .from(
+            ".cs-left-hl",
+            { opacity: 0, y: 30, duration: 0.7, ease: "power3.out" },
+            0.1
+          )
+          .from(
+            ".cs-statement",
+            { opacity: 0, y: 20, duration: 0.6, ease: "power3.out" },
+            0.22
+          )
+          .from(
+            ".cs-stats-row",
+            { opacity: 0, y: 18, duration: 0.55, ease: "power3.out" },
+            0.32
+          )
+          .from(
+            ".cs-left-rule",
+            {
+              scaleX: 0,
+              transformOrigin: "left",
+              duration: 0.5,
+              ease: "power2.inOut",
+            },
+            0.42
+          )
+          .from(
+            ".cs-reach-label",
+            { opacity: 0, duration: 0.4, ease: "power2.out" },
+            0.5
+          )
+          .from(
+            ".cs-social-btn",
+            {
+              opacity: 0,
+              y: 14,
+              scale: 0.9,
+              duration: 0.45,
+              ease: "back.out(1.4)",
+              stagger: 0.08,
+            },
+            0.55
+          );
+
+        /* Right column */
+        tl.from(
+          ".cs-form-top",
+          { opacity: 0, y: 24, duration: 0.6, ease: "power3.out" },
+          0.18
+        )
+          .from(
+            ".cs-field",
+            {
+              opacity: 0,
+              y: 16,
+              duration: 0.5,
+              ease: "power3.out",
+              stagger: 0.08,
+            },
+            0.32
+          )
+          .from(
+            ".cs-form__footer",
+            { opacity: 0, y: 12, duration: 0.5, ease: "power3.out" },
+            0.62
+          );
+      });
+    </script>
+
+    <!-- ═══════════════════════════════════════
+         VIMEO LIGHTBOX — global modal player
+    ═══════════════════════════════════════ -->
+    <div
+      class="vimeo-lightbox"
+      id="vimeoLightbox"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Video player"
+    >
+      <div class="vlb-backdrop" id="vlbBackdrop"></div>
+      <div class="vlb-frame-wrap">
+        <iframe
+          class="vlb-iframe"
+          id="vlbIframe"
+          frameborder="0"
+          allow="autoplay; fullscreen; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+        <video
+          class="vlb-video"
+          id="vlbVideo"
+          autoplay
+          playsinline
+          style="display: none; width: 100%; height: 100%;"
+        ></video>
+        
+        <div class="vlb-loader" id="vlbLoader" style="display:none;">
+          <div class="vlb-spinner"></div>
+        </div>
+
+        <div class="vlb-controls" id="vlbControls" style="display:none;">
+          <div class="vlb-progress-wrap" id="vlbProgressWrap">
+            <div class="vlb-progress-bar">
+              <div class="vlb-progress-fill" id="vlbProgressFill"></div>
+            </div>
+          </div>
+          <div class="vlb-btns">
+            <div class="vlb-btns-left">
+              <button class="vlb-ctrl-btn" id="vlbPlayPause" aria-label="Play/Pause">
+                <svg class="vlb-icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z" /></svg>
+                <svg class="vlb-icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" /></svg>
+              </button>
+              <div class="vlb-time">
+                <span id="vlbCurrent">00:00</span> / <span id="vlbDuration">00:00</span>
+              </div>
+            </div>
+            <div class="vlb-btns-right">
+              <button class="vlb-ctrl-btn" id="vlbMute" aria-label="Mute/Unmute">
+                <svg class="vlb-icon-vol" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+                <svg class="vlb-icon-mute" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.41.32-.85.58-1.33.76v2.06c1.02-.21 1.96-.65 2.76-1.28L19.73 21 21 19.73 4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="vlb-caption">
+          <span id="vlbTitle">PROJECT REEL</span>
+          <span id="vlbMeta">CINEMATIC CUT</span>
+        </div>
+      </div>
+      <button class="vlb-close" id="vlbClose" aria-label="Close video">
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+        >
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Design Gallery Lightbox (outside sections to avoid transform containment) -->
+    <!-- Lightbox — full-image preview with navigation -->
+    <div class="dg-lightbox" id="dgLightbox" hidden>
+      <div class="dg-lb-backdrop" id="dgLbBackdrop"></div>
+      <div class="dg-lb-card">
+        <button class="dg-lb-close" id="dgLbClose" aria-label="Close">
+          &times;
+        </button>
+        <div class="dg-lb-visual" id="dgLbVisual"></div>
+        <div class="dg-lb-info">
+          <span class="dg-lb-num" id="dgLbNum"></span>
+          <h3 class="dg-lb-title" id="dgLbTitle"></h3>
+        </div>
+        <div class="dg-lb-nav">
+          <button
+            class="dg-lb-arrow dg-lb-prev"
+            id="dgLbPrev"
+            aria-label="Previous image"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+            >
+              <path d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+          <button
+            class="dg-lb-arrow dg-lb-next"
+            id="dgLbNext"
+            aria-label="Next image"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+            >
+              <path d="M9 18l6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vercel Speed Insights -->
+    <script>
+      window.si =
+        window.si ||
+        function () {
+          (window.siq = window.siq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+  </body>
+</html>
